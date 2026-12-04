@@ -28,9 +28,9 @@ Files are organized below in the sequential order of the four-stage analysis pip
 │   ├── LLM_Ablation_Run2.csv                   # Unconstrained prompt ablation — Run 2 (scores + reasoning traces)
 │   ├── LLM_Ablation_Run3.csv                   # Unconstrained prompt ablation — Run 3 (scores + reasoning traces)
 │   └── CPE_phrasing_ablation_results.csv       # 50-case stylistic phrasing ablation scores & traces (Table VI)
-├── Supplemental_Material_A_CPE_Template.pdf      # Student-facing Jupyter Notebook assignment template
-├── Supplemental_Material_B_Grading_Rubric.pdf      # Course pedagogical grading rubric
-├── Supplemental_Material_C_LLM_Prompt.md           # Full constrained and unconstrained MEGA_SYSTEM_PROMPT text
+├── Supplemental_Material_A_CPE_Template.pdf    # Student-facing Jupyter Notebook assignment template
+├── Supplemental_Material_B_Grading_Rubric.pdf   # Course pedagogical grading rubric
+├── Supplemental_Material_C_LLM_Prompt.md        # Full constrained and unconstrained MEGA_SYSTEM_PROMPT text
 ├── requirements.txt
 └── LICENSE
 ```
