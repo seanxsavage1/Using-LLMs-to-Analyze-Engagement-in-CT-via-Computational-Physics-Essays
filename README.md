@@ -6,13 +6,14 @@ This repository contains the analysis notebooks, de-identified human and LLM eva
 > **Using Large Language Models to Analyze Engagement in Computational Thinking via Computational Physics Essays**  
 > Sean Savage, Amir Bralin, Paul Hur, and N. Sanjay Rebello  
 > *Physical Review Physics Education Research* (submitted)
+> 
 > Currently on arXiv: https://arxiv.org/abs/2605.07036
 
 ---
 
 ## Repository Structure
 
-```text
+
 ├── CSV with Human and LLM/
 │   ├── CPE_phrasing_ablation_results.csv   # 50-case stylistic robustness ablation scores & traces (Table VI)
 │   ├── Human_coded_essays.csv              # Expert human ground-truth scores (N = 100)
