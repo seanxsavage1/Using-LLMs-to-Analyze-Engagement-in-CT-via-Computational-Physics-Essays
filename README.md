@@ -13,7 +13,7 @@ This repository contains the analysis notebooks, de-identified human and LLM eva
 
 ## Repository Structure
 
-
+```text
 ├── CSV with Human and LLM/
 │   ├── CPE_phrasing_ablation_results.csv   # 50-case stylistic robustness ablation scores & traces (Table VI)
 │   ├── Human_coded_essays.csv              # Expert human ground-truth scores (N = 100)
