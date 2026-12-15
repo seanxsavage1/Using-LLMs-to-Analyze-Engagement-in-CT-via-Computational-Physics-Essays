@@ -48,3 +48,17 @@ Data collection and secondary analysis were approved under **Purdue University I
    git clone https://github.com/seanxsavage1/Using-LLMs-to-Analyze-Engagement-in-CT-via-Computational-Physics-Essays.git
    cd Using-LLMs-to-Analyze-Engagement-in-CT-via-Computational-Physics-Essays
    pip install -r requirements.txt
+   ```
+
+2. **Set your OpenAI API key** *(only required if re-running API-calling steps in `Github_1`, `Github_2`, or `Github_4`)*:
+   ```bash
+   export OPENAI_API_KEY="your-api-key-here"
+   ```
+   *(Windows PowerShell: `$env:OPENAI_API_KEY="your-api-key-here"`)*
+
+---
+
+## License & Funding
+
+- **License:** Source code in `Python Files/` is licensed under the **MIT License**; instructional materials, rubric prompts, and de-identified derived datasets are licensed under **CC BY 4.0** (see `LICENSE` for details).
+- **Acknowledgments:** This material is based upon work supported in part by the U.S. National Science Foundation under Grant **NSF-2300645**.
