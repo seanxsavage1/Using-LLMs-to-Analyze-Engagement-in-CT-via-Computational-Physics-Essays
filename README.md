@@ -37,22 +37,6 @@ Files are organized below in the sequential order of the four-stage analysis pip
 
 ---
 
-## Analysis Workflow & Reproducibility
-
-### Offline Reproduction (Uses Included CSVs — No API Key Required)
-* **Code 3 — Human vs. LLM Comparison (`Python Files/Github_3_LLM_HUMAN_Compared.ipynb`):** Runs directly on `CSV with Human and LLM/` to reproduce:
-  * **Tables II & IV (Primary Constrained Model):** 3-run majority-vote consensus and per-run Mean ± SD exact agreement, PABAK ± SD, majority-class baseline, Precision, Recall, and F1 across all 20 Computational Thinking sub-practices ($N = 100$).
-  * **Table V (Unconstrained Prompt Ablation):** Item-level and aggregate breadth metrics when human-calibrated negative constraints and examples are removed.
-  * **Table III (Holistic Quality Evaluation):** Domain-level and overall 0–2 quality Mean ± SE, exact agreement, Mean Absolute Error (MAE), and ordinal Krippendorff's $\alpha$.
-  * **Inter-Rater Consistency Check:** Disaggregated agreement across the three independent human coding subsets (`R1`: $n = 34$, `R2`: $n = 33$, `R3`: $n = 33$).
-* **Code 4 — Stylistic Phrasing Ablation Summary (`Python Files/Github_4_Phrasing_Ablation.ipynb`):** Evaluates `CSV with Human and LLM/CPE_phrasing_ablation_results.csv` offline to reproduce the 10 × 5 *Choosing Effective Computational Tools* comparison matrix and classification flip rate in **Table VI**.
-
-### End-to-End Pipeline (Requires Local Notebook Data + OpenAI API Key)
-* **Code 1 — Preprocessing & Visual Transcription (`Python Files/Github_1_CSV_Prep_for_LLM.ipynb`):** Redacts student identifiers from local `.ipynb` submissions and converts embedded figures into 1–3 sentence descriptions via `gpt-5.4-mini`.
-* **Code 2 — LLM Rubric Scoring (`Python Files/Github_2_LLM_Analysis.ipynb`):** Queries `gpt-5.4-mini` (`temperature=0.2`, structured JSON output) across three independent runs for both the constrained and unconstrained prompts.
-* **Code 4 — Stylistic Perturbation Generation (`Python Files/Github_4_Phrasing_Ablation.ipynb`):** Extracts tool-justification sentences from 10 true-positive notebooks, injects four stylistic rewrites (*Academic Jargon*, *Informal*, *Synonym-Swapped*, *Basic*) while holding code and context constant, and scores all 50 variants.
-
----
 
 ## Data Availability & IRB Privacy Boundary
 
