@@ -14,15 +14,15 @@ This repository contains the analysis notebooks, de-identified human and LLM eva
 | Path | Description |
 | :--- | :--- |
 | **`Python Files/`** | |
-| `Github_1_CSV_Prep_for_LLM.ipynb` | 1. PII redaction & two-stage multimodal figure-to-text pipeline |
-| `Github_2_LLM_Analysis.ipynb` | 2. 3-run Chain-of-Thought LLM rubric scoring (`gpt-5.4-mini`, $T=0.2$) |
+| `Github_1_CSV_Prep_for_LLM.ipynb` | 1. Redaction & two-stage multimodal figure-to-text pipeline |
+| `Github_2_LLM_Analysis.ipynb` | 2. Chain-of-Thought LLM rubric scoring |
 | `Github_3_LLM_HUMAN_Compared.ipynb` | 3. Offline evaluation: Tables II–V, PABAK, Krippendorff's $\alpha$, MAE, rater drift |
-| `Github_4_Phrasing_Ablation.ipynb` | 4. Stylistic phrasing perturbation & robustness test (Table VI) |
+| `Github_4_Phrasing_Ablation.ipynb` | 4. Stylistic phrasing perturbation & robustness test |
 | **`CSV with Human and LLM/`** | |
 | `Human_coded_essays.csv` | Expert human ground-truth scores ($N=100$) |
 | `LLM_Main_Run1.csv` – `Run3.csv` | Primary constrained rubric (scores + reasoning traces) |
 | `LLM_Ablation_Run1.csv` – `Run3.csv` | Unconstrained prompt ablation (scores + reasoning traces) |
-| `CPE_phrasing_ablation_results.csv` | 50-case stylistic phrasing ablation scores & traces (Table VI) |
+| `CPE_phrasing_ablation_results.csv` | 50-case stylistic phrasing ablation scores & traces |
 | **`Supplemental Materials & Config`** | |
 | `Supplemental_Material_A_CPE_Template.pdf` | Student-facing Jupyter Notebook assignment template |
 | `Supplemental_Material_B_Grading_Rubric.pdf` | Course pedagogical grading rubric |
