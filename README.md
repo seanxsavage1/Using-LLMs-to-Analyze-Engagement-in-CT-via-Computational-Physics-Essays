@@ -50,11 +50,10 @@ Data collection and secondary analysis were approved under **Purdue University I
    pip install -r requirements.txt
    ```
 
-2. **Set your OpenAI API key** *(only required if re-running API-calling steps in `Github_1`, `Github_2`, or `Github_4`)*:
+2. **Set your OpenAI API key** *(required if running API-calling steps in `Github_1`, `Github_2`, or `Github_4`)*:
    ```bash
    export OPENAI_API_KEY="your-api-key-here"
    ```
-   *(Windows PowerShell: `$env:OPENAI_API_KEY="your-api-key-here"`)*
 
 ---
 
